@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "624737597695",
+    "firebase_url": "https://easytravelapplication-c84c7-default-rtdb.firebaseio.com",
+    "project_id": "easytravelapplication-c84c7",
+    "storage_bucket": "easytravelapplication-c84c7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624737597695:android:b40762324db462568cb4ca",
+        "android_client_info": {
+          "package_name": "com.example.easytravelapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "624737597695-il6h40ma69oon2pmbk9l82d4tooikml5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.easytravelapplication",
+            "certificate_hash": "a10b13c377a91be4509e221ba78cc0a406579085"
+          }
+        },
+        {
+          "client_id": "624737597695-un9ufn1c2nsg9jrhiok6bb8vgoo20f1h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAht9cj3YjeX6IDMlxKm0eiMC67O6idr1w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "624737597695-un9ufn1c2nsg9jrhiok6bb8vgoo20f1h.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

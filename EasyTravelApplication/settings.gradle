@@ -1,0 +1,24 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+
+        // Add JitPack to pluginManagement if needed
+        maven { url "https://jitpack.io" }
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+
+        // Ensure JitPack is included here
+        maven { url "https://jitpack.io" }
+    }
+}
+
+rootProject.name = "EasyTravelApplication"
+include ':app'
